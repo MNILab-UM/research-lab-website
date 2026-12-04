@@ -1,6 +1,6 @@
 ---
 layout: member
-category: Master Students
+category: Alumni
 title: Jiaxuan Tang
 image: tangjiaxuan.jpg
 role: Master Student

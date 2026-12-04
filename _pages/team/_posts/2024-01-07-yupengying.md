@@ -1,6 +1,6 @@
 ---
 layout: member
-category: Master Students
+category: Alumni
 title: Yupeng Ying
 image: yingyupeng.jpg
 role: Master Student

@@ -1,6 +1,6 @@
 ---
 layout: member
-category: Master Students
+category: Alumni
 title: Jingwen Fang
 image: fangjingwen.jpg
 role: Master Student

@@ -1,6 +1,6 @@
 ---
 layout: member
-category: Master Students
+category: Alumni
 title: Yuewen Bian
 image: bianyuewen.jpg
 role: Master Student
