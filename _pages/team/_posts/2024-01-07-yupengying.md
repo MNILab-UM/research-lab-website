@@ -3,7 +3,7 @@ layout: member
 category: Alumni
 title: Yupeng Ying
 image: yingyupeng.jpg
-role: Master Student
+role: Master Student Graduate
 permalink: 'team/YupengYing'
 
 ---

@@ -3,7 +3,7 @@ layout: member
 category: Alumni
 title: Jiaxuan Tang
 image: tangjiaxuan.jpg
-role: Master Student
+role: Master Student Graduate
 permalink: 'team/JiaxuanTang'
 
 ---

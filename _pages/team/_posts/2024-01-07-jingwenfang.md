@@ -3,7 +3,7 @@ layout: member
 category: Alumni
 title: Jingwen Fang
 image: fangjingwen.jpg
-role: Master Student
+role: Master Student Graduate
 permalink: 'team/JingwenFang'
 
 ---

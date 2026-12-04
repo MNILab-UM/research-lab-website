@@ -3,7 +3,7 @@ layout: member
 category: Alumni
 title: Yuewen Bian
 image: bianyuewen.jpg
-role: Master Student
+role: Master Student Graduate
 permalink: 'team/YuewenBian'
 
 ---
